@@ -1,6 +1,4 @@
-Welcome to the zeeksuite wiki!
-
-### Overview
+### Welcome to the zeeksuite wiki!
 
 zeeksuite is a collection of tools to help you get started or maintain an existing
 [Zeek](https://zeek.org) install. This repository contains [Packer](https://packer.io) manifests configured to
