@@ -1,0 +1,3 @@
+- [ ] Address bugs - make sure zeek can run in standalone as zeek user
+- [ ] Add hello world to initial start-up as verification step
+- [ ] Port mirror. Add second nic to VM.
