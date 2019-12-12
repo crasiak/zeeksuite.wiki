@@ -14,3 +14,4 @@ for collection. A mirror port setup is in the works.
 The Ansible Zeek role should install on any existing Ubuntu 18.04 virtual
 machine.
 
+It'll be a bit free-form for now, but will try to cross-link
